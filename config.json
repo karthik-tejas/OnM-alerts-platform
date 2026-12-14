@@ -1,0 +1,54 @@
+{
+  "recipient_emails": [
+    "karthik.v@selcofoundation.org"
+  ],
+  "sender_email": "O&M Alerts <onboarding@resend.dev>",
+  "email_subject_prefix": "Daily O&M & Tender Updates",
+  "keywords": [
+    "Maintenance",
+    "Operations",
+    "Rectifications",
+    "Repairs",
+    "Replacement",
+    "Repair and Maintenance",
+    "Service and Upkeep",
+    "Operational Support",
+    "Service Operations",
+    "MRO",
+    "Preventive Maintenance",
+    "Predictive Maintenance",
+    "Condition-Based Maintenance",
+    "Corrective Maintenance",
+    "Reactive Maintenance",
+    "Total Productive Maintenance",
+    "Reliability-Centered Maintenance"
+  ],
+  "sector_filters": [
+    "solar OR \"renewable energy\" OR wind OR \"energy storage\"",
+    "\"PPP\" OR \"BOT\" OR \"BOOT\" OR \"HAM\" OR \"TOT\" OR \"government\" OR \"PSU\""
+  ],
+  "query_modifiers": [
+    "project",
+    "tender OR RFP OR bid"
+  ],
+  "exclude_keywords": [
+    "hospital",
+    "software",
+    "IT",
+    "stock",
+    "share price",
+    "automobile",
+    "residential"
+  ],
+  "rss_feeds": [
+    "https://www.saurenergy.com/rss",
+    "https://www.pv-magazine-india.com/feed/",
+    "https://energy.economictimes.indiatimes.com/rss/renewable",
+    "https://energy.economictimes.indiatimes.com/rss/power"
+  ],
+  "lookback_hours": 24,
+  "max_results_per_query": 10,
+  "enabled_sources": [
+    "google_news"
+  ]
+}

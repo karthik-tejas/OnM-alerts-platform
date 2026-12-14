@@ -1,0 +1,4 @@
+feedparser==6.0.14
+requests==2.34.2
+resend==2.56.2
+python-dotenv==1.2.4
