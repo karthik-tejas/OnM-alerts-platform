@@ -9,7 +9,7 @@ A modular Python application that monitors Operation & Maintenance (O&M) news, p
 - **Smart Deduplication & Sorting**: Normalizes titles and URLs across queries and editions, and sorts all updates in a single flat list by most recent first.
 - **Outlook-Compatible HTML Digest**: Generates a clean, single-column, inline-CSS email featuring clickable headlines, source name, IST publication time, and keyword badges.
 - **Dry-Run Preview Mode**: Generates `preview.html` locally without requiring `RESEND_API_KEY` or sending an email.
-- **Automated Daily Delivery**: Includes a GitHub Actions workflow scheduled at **8:00 AM IST** (`02:30 UTC`) every day.
+- **Automated Daily Delivery**: Includes a GitHub Actions workflow scheduled at **7:53 AM IST** (`02:23 UTC`) every day (off-peak minute to avoid GitHub cron queue congestion).
 
 ## Project Structure
 
@@ -90,7 +90,7 @@ Edit `config.json` to customize recipients, keywords, modifiers, lookback window
    - Name: `RESEND_API_KEY`
    - Value: your Resend API key (`re_...`)
 4. Make sure `config.json` has your desired `recipient_emails` and `sender_email` committed.
-5. The workflow `.github/workflows/daily_alert.yml` runs automatically every day at **8:00 AM IST** (`30 2 * * *` UTC). You can also trigger an immediate run from the **Actions** tab using **Run workflow** (`workflow_dispatch`).
+5. The workflow `.github/workflows/daily_alert.yml` runs automatically every day at **7:53 AM IST** (`23 2 * * *` UTC). You can also trigger an immediate run from the **Actions** tab using **Run workflow** (`workflow_dispatch`).
 
 ## Adding a Custom News or Tender Source
 
