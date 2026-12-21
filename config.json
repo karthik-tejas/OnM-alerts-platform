@@ -32,7 +32,6 @@
     "tender OR RFP OR bid"
   ],
   "exclude_keywords": [
-    "hospital",
     "software",
     "IT",
     "stock",
