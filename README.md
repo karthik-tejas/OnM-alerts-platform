@@ -9,7 +9,7 @@ A modular Python application that monitors Operation & Maintenance (O&M) news, p
 - **Smart Deduplication & Sorting**: Normalizes titles and URLs across queries and editions, and sorts all updates in a single flat list by most recent first.
 - **Outlook-Compatible HTML Digest**: Generates a clean, single-column, inline-CSS email featuring clickable headlines, source name, IST publication time, and keyword badges.
 - **Dry-Run Preview Mode**: Generates `preview.html` locally without requiring `RESEND_API_KEY` or sending an email.
-- **Automated Daily Delivery**: Includes a GitHub Actions workflow scheduled at **7:53 AM IST** (`02:23 UTC`) every day (off-peak minute to avoid GitHub cron queue congestion).
+- **Automated Daily Delivery**: Includes a GitHub Actions workflow triggered daily at **8:00 AM IST** via `workflow_dispatch` (e.g., `cron-job.org`) to avoid GitHub cron queue delays.
 
 ## Project Structure
 
@@ -90,7 +90,7 @@ Edit `config.json` to customize recipients, keywords, modifiers, lookback window
    - Name: `RESEND_API_KEY`
    - Value: your Resend API key (`re_...`)
 4. Make sure `config.json` has your desired `recipient_emails` and `sender_email` committed.
-5. The workflow `.github/workflows/daily_alert.yml` runs automatically every day at **7:53 AM IST** (`23 2 * * *` UTC). You can also trigger an immediate run from the **Actions** tab using **Run workflow** (`workflow_dispatch`).
+5. The workflow `.github/workflows/daily_alert.yml` is triggered via `workflow_dispatch` (configured on `cron-job.org` for **8:00 AM IST** daily to avoid GitHub's native cron queue delays). You can also trigger an immediate run from the **Actions** tab using **Run workflow**.
 
 ## Adding a Custom News or Tender Source
 

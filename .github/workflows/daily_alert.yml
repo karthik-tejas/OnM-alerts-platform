@@ -1,9 +1,7 @@
 name: Daily O&M & Tender Alerts
 
 on:
-  schedule:
-    # Runs daily at 07:53 AM IST (02:23 AM UTC) to avoid top/half-hour GitHub Actions queue congestion
-    - cron: '23 2 * * *'
+  # Triggered daily at 08:00 AM IST via cron-job.org (workflow_dispatch API)
   workflow_dispatch:
 
 jobs:
